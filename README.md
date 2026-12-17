@@ -37,3 +37,6 @@ I tested factoral, it only works with up to around 10 until it begins to overflo
 
 ## Next Step
 My goal for the future is to make the overflow shrink the text size to make it fit in the display.
+## New Project
+I have started a new project called Dragon Dungeon. The link to the Github repository is here:
+https://github.com/Lachlan-School/Group4Programming1
